@@ -155,7 +155,7 @@ export default function Home() {
               <Link className="btn btn-line-l" href="/the-way-back-home">Learn more</Link>
             </div>
           </div>
-          <div style={{ flex: '1 1 420px', minWidth: 0 }}>
+          <div style={{ flex: '1 1 420px', minWidth: 0, alignSelf: 'center' }}>
             <p className="eyebrow">Featured in <i>Lion’s Roar</i></p>
             <p style={{ margin: '16px 0 0', color: 'var(--ink2)', maxWidth: 420 }}>Essays on attachment, honesty and contemplative practice.</p>
             <Link className="lnk" href="/writing" style={{ marginTop: 20, color: 'var(--f1)' }}>Read the essays <Arrow /></Link>
