@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { AMAZON_URL, APP_URL, AUDIBLE_URL, SITE_URL, pageMeta } from '@/lib/site'
+import { AMAZON_REVIEW_URL, AMAZON_URL, APP_URL, AUDIBLE_URL, SITE_URL, pageMeta } from '@/lib/site'
 import { Arrow, Closing, ELLIOTT_QUOTE, Hero, List, Page, Quote, Section } from '@/components/site/ui'
 
 export const metadata = pageMeta(
@@ -127,6 +127,9 @@ export default function Book() {
               Daniel J. Ahearn is an LMFT and IAT-certified attachment therapist and Director of Culture at Ascend Healthcare, a residential treatment program for adolescents in Los Angeles. The book distills over a decade of clinical work with teenagers and their parents into a framework any family can use.
             </p>
             <Link className="lnk" href="/about" style={{ color: 'var(--f1)', textDecoration: 'none' }}>More about Daniel <Arrow /></Link>
+            <p style={{ marginTop: 28, fontSize: 15 }}>
+              Read the book? A short <a className="lnk" href={AMAZON_REVIEW_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--f1)' }}>review on Amazon</a> helps other parents find it.
+            </p>
           </div>
         </div>
       </Section>
