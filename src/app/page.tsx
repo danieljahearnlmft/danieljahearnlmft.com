@@ -25,12 +25,6 @@ const steps = [
   { l: 'L', c: '#A04A32', n: 'Step four', t: 'Lean back in', d: 'The gesture of return. An apology, a seat beside them, a look that says the relationship is still here.' },
 ]
 
-const essays = [
-  { t: 'Parenting Teens with Presence', d: 'Five ways to support and connect with your teenage children.', h: 'https://www.lionsroar.com/parenting-teens-with-presence/' },
-  { t: 'How to Be Honest With Yourself', d: 'False positivity erodes truth and intimacy. A path toward honesty.', h: 'https://www.lionsroar.com/when-resilience-becomes-repression/' },
-  { t: 'The Nine Breaths of Purification', d: 'A short Bön practice to clear the mind and reconnect with the body.', h: 'https://www.lionsroar.com/let-the-nine-breaths-of-purification-clear-your-mind-and-open-your-heart/' },
-]
-
 export default function Home() {
   return (
     <Page>
@@ -49,14 +43,6 @@ export default function Home() {
             <Image src="/images/home/portrait.jpg" alt="Daniel J. Ahearn, LMFT" width={880} height={1100} priority />
           </div>
         </div>
-      </section>
-
-      {/* Trust bar */}
-      <section className="row trust" aria-label="Credentials">
-        <span>Licensed Marriage &amp; Family Therapist</span>
-        <span>IAT-Certified</span>
-        <span>Trained directly with Dr. Daniel P. Brown and Dr. David Elliott</span>
-        <span>Over a decade in clinical practice</span>
       </section>
 
       <Quote {...ELLIOTT_QUOTE} />
@@ -171,14 +157,8 @@ export default function Home() {
           </div>
           <div style={{ flex: '1 1 420px', minWidth: 0 }}>
             <p className="eyebrow">Featured in <i>Lion’s Roar</i></p>
-            <h2 className="h2" style={{ fontSize: 'clamp(34px,4vw,48px)', lineHeight: 1.1, marginBottom: 32 }}>Selected essays</h2>
-            {essays.map((e) => (
-              <a key={e.h} className="essay" href={e.h} target="_blank" rel="noopener noreferrer">
-                <span style={{ flex: 1, minWidth: 0 }}><span className="et">{e.t}</span><span className="ed">{e.d}</span></span>
-                <Arrow size={20} color="#6B5320" />
-              </a>
-            ))}
-            <Link className="lnk" href="/writing" style={{ marginTop: 28, color: 'var(--f1)' }}>All writing <Arrow /></Link>
+            <p style={{ margin: '16px 0 0', color: 'var(--ink2)', maxWidth: 420 }}>Essays on attachment, honesty and contemplative practice.</p>
+            <Link className="lnk" href="/writing" style={{ marginTop: 20, color: 'var(--f1)' }}>Read the essays <Arrow /></Link>
           </div>
         </div>
       </section>
