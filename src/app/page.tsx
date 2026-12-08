@@ -11,11 +11,11 @@ export const metadata = pageMeta(
 )
 
 const tiles = [
-  { label: 'I’m activated', color: '#D8765A' },
-  { label: 'My teen is shut down', color: '#7FA2C9' },
-  { label: 'We had a rupture', color: '#C9A96A' },
-  { label: 'I want to repair', color: '#7DB28A' },
-  { label: 'Things are good', color: '#E9E1CF' },
+  { label: 'I’m activated', state: 'activated', color: '#D8765A' },
+  { label: 'My teen is shut down', state: 'shutdown', color: '#7FA2C9' },
+  { label: 'We had a rupture', state: 'rupture', color: '#C9A96A' },
+  { label: 'I want to repair', state: 'repair', color: '#7DB28A' },
+  { label: 'Things are good', state: 'good', color: '#E9E1CF' },
 ]
 
 const steps = [
@@ -102,7 +102,7 @@ export default function Home() {
           </div>
           <div style={{ flex: '1 1 400px', minWidth: 0, display: 'flex', flexDirection: 'column', gap: 14 }}>
             {tiles.map((t) => (
-              <a key={t.label} className="tile plausible-event-name=App+Open" href={APP_URL} target="_blank" rel="noopener noreferrer">
+              <a key={t.label} className="tile plausible-event-name=App+Open" href={`${APP_URL}/#state=${t.state}`} target="_blank" rel="noopener noreferrer">
                 <span className="dot" aria-hidden="true" style={{ background: t.color }} />
                 <span style={{ flex: 1 }}>{t.label}</span>
                 <Arrow size={20} color="#C9A96A" />
